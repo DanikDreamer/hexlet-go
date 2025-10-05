@@ -1,3 +1,3 @@
 package greeting
 
-var greeting string = "Hello, Hexlet!"
+var greeting string = "Hexlet for Brave!"
